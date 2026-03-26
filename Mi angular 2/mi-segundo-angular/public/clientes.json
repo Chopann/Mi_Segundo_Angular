@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Oscar",
+        "email": "oscar@gmail.com",
+        "phone": "3015698741"
+    },
+    {
+        "id": 2,
+        "name": "Julian",
+        "email": "julian@gmail.com",
+        "phone": "3001112233"
+    },
+    {
+        "id": 3,
+        "name": "Juan",
+        "email": "juan@gmail.com",
+        "phone": "3001234567"
+    },
+    {
+        "id": 4,
+        "name": "Jose",
+        "email": "jose@gmail.com",
+        "phone": "3109876543"
+    },
+    {
+        "id": 5,
+        "name": "Carlos",
+        "email": "carlos@gmail.com",
+        "phone": "3155557890"
+    },
+    {
+        "id": 6,
+        "name": "Mateo",
+        "email": "mateo@gmail.com",
+        "phone": "3204563210"
+    },
+    {
+        "id": 7,
+        "name": "Manuel",
+        "email": "manuel@gmail.com",
+        "phone": "3181112233"
+    },
+    {
+        "id": 8,
+        "name": "Sofia",
+        "email": "sofia@gmail.com",
+        "phone": "6012345678"
+    },
+    {
+        "id": 9,
+        "name": "Valeria",
+        "email": "valeria@gmail.com",
+        "phone": "6048765432"
+    },
+    {
+        "id": 10,
+        "name": "Kevin",
+        "email": "kevin@gmail.com",
+        "phone": "6029876543"
+    }
+]

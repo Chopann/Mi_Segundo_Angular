@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "nombre": "Mazda cx30",
+        "cilindraje": "1.4",
+        "link": "https://alciautosmazda.com/wp-content/uploads/2020/02/detalles-mazda-cx-30-exterior.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Toyota Fortuner",
+        "cilindraje": "2.4",
+        "link": "https://novago.africa/wp-content/uploads/2024/06/TOYOTA-FORTUNER-1.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Honda Civic 2025",
+        "cilindraje": "2.0",
+        "link": "https://cdn.prod.website-files.com/5ec85520c4dfff034b036be2/6663390ee34d857c33dee373_2025-honda-civic-hybrid_main.webp"
+    },
+    {
+        "id": 4,
+        "nombre": "Hyundai Elantra 2025",
+        "cilindraje": "2.0",
+        "link": "https://di-uploads-pod7.dealerinspire.com/kearnymesahyundai/uploads/2024/10/2025-Hyundai-Elantra.png"
+    },
+    {
+        "id": 5,
+        "nombre": "Ford Mustang Ecoboost 2025",
+        "cilindraje": "2.3",
+        "link": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/mustang/2026/jellybeans/26_frd_mst_dkhrp_crgr_ps34_v1.png"
+    },
+    {
+        "id": 6,
+        "nombre": "Chevrolet Equinox 2025",
+        "cilindraje": "1.5",
+        "link": "https://acnews.blob.core.windows.net/imgnews/paragraph/NPAZ_563e94c3bbcb4f8fb08939f45c3b780d.webp"
+    },
+    {
+        "id": 7,
+        "nombre": "Audi R8",
+        "cilindraje": "5.2",
+        "link": "https://cdn.motor1.com/images/mgl/XB32Xe/s3/2023-audi-r8-v10-gt-rwd.jpg"
+    },
+    {
+        "id": 8,
+        "nombre": "Lamborghini Huracán",
+        "cilindraje": "5.2",
+        "link": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/huracan/evo/2022/10_06/over/hura_evo_over_01_m.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Dodge Viper",
+        "cilindraje": "8.4",
+        "link": "https://hips.hearstapps.com/hmg-prod/images/dodge-viper-gtc-acr-extreme-1-of-1-1640807099.jpg?crop=1xw:0.8828125xh;center,top&resize=1200:*"
+    },
+    {
+        "id": 10,
+        "nombre": "Bugatti Bolide",
+        "cilindraje": "8.0",
+        "link": "https://robbreport.com/wp-content/uploads/2025/06/opener-w-_221410.jpg"
+    }
+]

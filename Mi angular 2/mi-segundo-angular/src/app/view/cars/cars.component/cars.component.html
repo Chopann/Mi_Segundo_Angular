@@ -1,0 +1,51 @@
+<div class="container my-5">
+
+<!-- <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Cilindraje</th>
+      <th scope="col">link</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (c of car; track c.id) {
+    <tr>
+      <th scope="row">{{c.id}}</th>
+      <td>{{c.nombre}}</td>
+      <td>{{c.cilindraje}}</td>
+      <td> <a href="{{c.link}}" target="_blank">Ver imagen</a></td>
+    </tr>
+  }
+  </tbody>
+</table> -->
+
+@if (cars$ | async; as cars){
+  <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Cilindraje</th>
+      <th scope="col">link</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (c of cars; track c.id) {
+    <tr>
+      <th scope="row">{{c.id}}</th>
+      <td>{{c.nombre}}</td>
+      <td>{{c.cilindraje}}</td>
+      <td> <a href="{{c.link}}" target="_blank">Ver imagen</a></td>
+    </tr>
+  }
+  </tbody>
+</table>
+
+@for (c of cars; track c.id){
+  <div>{{c.nombre}}</div>
+}
+} @else {
+  <p>Cargando...</p>
+}

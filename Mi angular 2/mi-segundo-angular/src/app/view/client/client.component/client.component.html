@@ -1,0 +1,53 @@
+<div class="container my-5">
+
+<!-- <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Email</th>
+      <th scope="col">Teléfono</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (c of client; track c.id) {
+    <tr>
+      <th scope="row">{{c.id}}</th>
+      <td>{{c.name}}</td>
+      <td>{{c.email}}</td>
+      <td>{{c.phone}}</td>
+    </tr>
+  }
+  </tbody>
+</table> -->
+
+@if (clients$ | async; as clients){
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Email</th>
+      <th scope="col">Teléfono</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (c of clients; track c.id) {
+    <tr>
+      <th scope="row">{{c.id}}</th>
+      <td>{{c.name}}</td>
+      <td>{{c.email}}</td>
+      <td>{{c.phone}}</td>
+    </tr>
+  }
+  </tbody>
+</table>
+
+
+@for (c of clients; track c.id){
+  <div>{{c.name}}</div>
+}
+} @else {
+  <p>Cargando...</p>
+}
